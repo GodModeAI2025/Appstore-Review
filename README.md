@@ -94,4 +94,4 @@ Der Skill ersetzt keine Rechtsberatung zu DSGVO, COPPA, Finanz- oder Glücksspie
 
 ## Lizenz
 
-MIT
+Privates Forschungs- und Schulungsprojekt. Für den eigenen Skill gilt die [MIT-Lizenz](LICENSE).
